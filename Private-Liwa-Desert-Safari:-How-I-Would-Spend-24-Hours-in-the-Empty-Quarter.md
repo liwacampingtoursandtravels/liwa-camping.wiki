@@ -1,4 +1,4 @@
-Plan a [text](https://www.liwacamping.com/blog/liwa-desert-safari-abu-dhabi-planning/)with Liwa Camping Tours and Travel LLC. Call +971 55 243 8003 for custom dune trips and Liwa camping in Abu Dhabi.
+Book a [Private Liwa Desert Safari ](https://www.liwacamping.com/blog/liwa-desert-safari-abu-dhabi-planning/)with Liwa Camping Tours and Travel LLC. Call +971 55 243 8003 for custom dune trips and Liwa camping in Abu Dhabi.
 ![alt](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWPAKBVrfs-XRSO2r_qv-TvnLH44f6guFvikRa7pV9qcZRguTptRN_MSOkCiD8tSrSX4IGgKtatzXC2bNYD-2WkcJ-1bGeK1YZi8RhTgM-B0z-6kyTsEtQwW-hAA_2eMDWiJM7xKPzABk0kCtI0Hcys9TcNrAYDpnsYPGUmaKlx-Dq_dH1mYBtUl_TfL0/w640-h336/Private%20Liwa%20Desert%20Safari%20Adventure%20(2)%20(2).png)
 
 
